@@ -97,8 +97,9 @@ Fly.io Sprites / Machines.
 
 ## Evidence
 
-`snapshot.html` (static copy of the running dashboard) and `screenshot.png`
-are added after filming on the Sprite.
+`snapshot.html` (static copy of the running dashboard, 25 runs: 1 REAL row
+fetched through the GitHub connector, 24 SIMULATED seed rows) and
+`screenshot.png` are included in this repo.
 
 ## Endpoints
 
