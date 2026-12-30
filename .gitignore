@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+agentops-state.json
+agentops-agent-state.json
+*.tmp
+.env
