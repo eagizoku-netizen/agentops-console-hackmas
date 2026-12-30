@@ -232,7 +232,9 @@ PAGE = """<!doctype html><html lang=en><head><meta charset=utf-8>
 body{font-family:system-ui;margin:2rem;background:#0b1020;color:#e8ecf8}
 .card{display:inline-block;background:#161d38;border-radius:12px;padding:1rem 1.4rem;margin:.4rem}
 .big{font-size:2rem;font-weight:700}.fail{color:#ff7a7a}.ok{color:#7affb0}
-table{border-collapse:collapse;margin-top:1rem}td,th{padding:.4rem .8rem;border-bottom:1px solid #2a3358}
+table{border-collapse:collapse;margin-top:1rem;width:100%}
+td,th{padding:.4rem .8rem;border-bottom:1px solid #2a3358;text-align:left;vertical-align:top}
+th{white-space:nowrap}td:last-child{word-break:break-word;min-width:12rem}
 button{background:#5b6cff;color:#fff;border:0;border-radius:8px;padding:.6rem 1rem;cursor:pointer}
 .badge{border-radius:6px;padding:.1rem .45rem;font-size:.75rem;font-weight:700}
 .sim{background:#5a4a12;color:#ffd75e}.real{background:#123f24;color:#7affb0}
